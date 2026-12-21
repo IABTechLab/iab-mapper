@@ -1,162 +1,23 @@
-# Contributing to IAB Mapper
+# Contribution Terms (IPR)
 
-Thank you for your interest in contributing to the IAB Mapper! This project helps the industry migrate from IAB Content Taxonomy 2.x to 3.0, and we welcome contributions from the community.
+**Read this before filing any issues and Pull Requests..**
 
-## 🚀 Getting Started
+By submitting a contribution to this repository (including a pull request, issue, comment, or other material), you agree, on behalf of yourself and any entity you represent, that:
 
-### Development Setup
+**(a) Copyright.** Your contribution is licensed to IAB Tech Lab under the license as described in LICENSE,md file in this repository. For example, it is Creative Commons Attribution 3.0 or 4.0 License for specifications and guidance documents and for software code in the repository, the Apache License 2.0, and may be used, modified, and made available to the public under that license.
 
-1. **Fork and clone** the repository
-   ```bash
-   git clone https://github.com/your-username/iab-mapper.git
-   cd iab-mapper
-   ```
+**(b) Patents.** You grant IAB Tech Lab and each implementer of the this Specification and/or Software a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable license under any patent claims owned or controlled by you or your affiliates that are necessarily infringed by implementing the portions of the Specification that incorporate your contribution, to make, have made, use, sell, offer to sell, import, and otherwise distribute implementations of the Specification and /or Software. This license terminates as to any party that asserts a patent infringement claim against an implementation of the Specification.
 
-2. **Create a virtual environment**
-   ```bash
-   python -m venv .venv
-   source .venv/bin/activate  # On Windows: .venv\Scripts\activate
-   ```
+**(c) Authority.** You have the right to submit the contribution and grant these licenses, including, if you are contributing on behalf of your employer, your employer's authorization.
 
-3. **Install dependencies**
-   ```bash
-   # Basic installation
-   pip install -e .
-   
-   # With embeddings support
-   pip install -e ".[emb]"
-   
-   # Development dependencies
-   pip install -r requirements-dev.txt
-   ```
+**(d) IAB Tech Lab members.** If you are an IAB Tech Lab member, your contributions remain subject to the [IAB Tech Lab IPR Policy,](https://iabtechlab.com/ipr-iab-techlab/acknowledge-ipr/) which controls in the event of any conflict with these terms.
 
-4. **Run tests** to ensure everything works
-   ```bash
-   pytest -q
-   ```
+If you cannot agree to these terms, please do not submit a contribution and contact support@iabtechlab.com instead.
 
-5. **Create a feature branch**
-   ```bash
-   git checkout -b feature/your-feature-name
-   ```
+Licensing of the repository:  Full terms are described in LICENSE.md
 
-## 📝 Types of Contributions
+**Do not file anything you consider confidential. This repository is public. Rate cards, deal terms, client names and inventory data filed here are public the moment you press submit. Anonymise your examples.**
 
-### Bug Reports
-- Use the [bug report template](.github/ISSUE_TEMPLATE/bug_report.md)
-- Include reproduction steps, expected vs actual behavior, and environment details
-- Provide sample data if possible (anonymized)
+## Code of conduct
 
-### Feature Requests
-- Use the [feature request template](.github/ISSUE_TEMPLATE/feature_request.md)
-- Explain the use case and expected behavior
-- Consider if the feature aligns with the project's scope
-
-### Code Contributions
-- **Small fixes:** Direct PRs are welcome
-- **Larger features:** Open an issue first to discuss the approach
-- **Documentation:** Always welcome improvements to README, docstrings, or examples
-
-## 🔧 Development Guidelines
-
-### Code Style
-- Follow PEP 8 for Python code
-- Use type hints where appropriate
-- Add docstrings for new functions/classes
-- Keep functions focused and testable
-
-### Commit Style
-Use conventional commits where possible:
-- `feat:` New features
-- `fix:` Bug fixes
-- `docs:` Documentation changes
-- `chore:` Maintenance tasks
-- `test:` Test additions/changes
-- `refactor:` Code refactoring
-- `perf:` Performance improvements
-
-### Testing
-- Add tests for new functionality
-- Ensure existing tests pass: `pytest -q`
-- Test with sample data from the `demo/` directory
-- Consider edge cases and error conditions
-
-### Pull Request Process
-
-1. **Update documentation** if you change functionality
-2. **Add tests** for new features
-3. **Update CHANGELOG.md** with your changes
-4. **Ensure all tests pass**
-5. **Request review** from maintainers
-
-### PR Description Template
-```markdown
-## Description
-Brief description of changes
-
-## Type of Change
-- [ ] Bug fix
-- [ ] New feature
-- [ ] Documentation update
-- [ ] Performance improvement
-- [ ] Refactoring
-
-## Testing
-- [ ] Tests pass locally
-- [ ] Added tests for new functionality
-- [ ] Tested with sample data
-
-## Screenshots/Logs
-If applicable, add screenshots or logs showing the changes.
-```
-
-## 🧪 Testing with Sample Data
-
-The repository includes sample data in the `demo/` directory:
-- `sample_2x_codes.csv` - Small test dataset
-- `sample_2x_codes_large.csv` - Larger test dataset
-- `sample_2x_codes.json` - JSON format examples
-
-Test your changes with:
-```bash
-# Test with small dataset
-iab-mapper demo/sample_2x_codes.csv -o test_output.json
-
-# Test with larger dataset
-iab-mapper demo/sample_2x_codes_large.csv -o test_output_large.json
-```
-
-## 📊 Performance Considerations
-
-- The mapper processes data locally, so performance matters
-- Consider memory usage with large datasets
-- Embeddings can be memory-intensive - test with realistic data sizes
-- Profile changes that might affect processing speed
-
-## 🔒 Security & Privacy
-
-- This tool processes data locally - no external APIs by default
-- Be mindful of any changes that might introduce external dependencies
-- Ensure PII handling remains local-only
-- Test offline functionality
-
-## 📞 Getting Help
-
-- **Issues:** [GitHub Issues](https://github.com/mixpeek/iab-mapper/issues)
-- **Discussions:** Use GitHub Discussions for questions
-- **Documentation:** Check the [README](README.md) and inline docs
-
-## 🎯 Project Goals
-
-The IAB Mapper aims to:
-- Simplify IAB 2.x → 3.0 migration for the industry
-- Provide reliable, auditable mapping results
-- Support local-first processing for privacy
-- Enable extensibility through custom synonyms and overrides
-
-When contributing, keep these goals in mind and consider how your changes support the broader industry adoption of IAB 3.0.
-
----
-
-Thank you for contributing to the IAB Mapper! 🚀
-
+Participation is governed by CODE_OF_CONDUCT.md. Debate the specification, not the people commenting on it.
